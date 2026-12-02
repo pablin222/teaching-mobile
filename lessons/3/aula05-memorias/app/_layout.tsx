@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
+import { ColecaoProvider } from "../src/colecao";
 
 export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return <ColecaoProvider><Stack screenOptions={{ headerShown: false }} /></ColecaoProvider>;
 }
